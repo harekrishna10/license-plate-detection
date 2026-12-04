@@ -1,0 +1,13 @@
+backend/data/uploads/
+backend/data/results/
+backend/__pycache__/
+backend/venv/
+
+frontend/node_modules/
+frontend/dist/
+
+.env
+.env.*
+
+__pycache__/
+*.pyc
